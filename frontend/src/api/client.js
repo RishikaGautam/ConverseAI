@@ -1,4 +1,6 @@
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+// Empty string = relative URLs = same origin (production, single deployment)
+// Set VITE_API_URL=http://localhost:8000 in frontend/.env.local for local dev
+const API_URL = import.meta.env.VITE_API_URL ?? "";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_URL}${path}`, {
