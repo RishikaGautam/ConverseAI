@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.local
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+backend/app/rag/.cache/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS
+.DS_Store
